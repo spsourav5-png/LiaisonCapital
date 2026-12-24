@@ -83,11 +83,11 @@ const Swap = () => {
   const uniswapDirectUrl = `https://app.uniswap.org/swap?chain=mainnet&inputCurrency=${USDT_ADDRESS}&outputCurrency=${LIAISON_TOKEN.address}`;
 
   return (
-    <div style={{ position: 'relative', zIndex: 1, minHeight: 'calc(100vh - 72px)', padding: '60px 24px' }}>
+    <div className="swap-page" style={{ position: 'relative', zIndex: 1, minHeight: 'calc(100vh - 72px)', padding: '60px 24px' }}>
       <div className="page-bg" />
       
       <div style={{ maxWidth: '1200px', margin: '0 auto' }}>
-        <div style={{ 
+        <div className="swap-page-grid" style={{ 
           display: 'grid', 
           gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 400px), 1fr))', 
           gap: '40px',
