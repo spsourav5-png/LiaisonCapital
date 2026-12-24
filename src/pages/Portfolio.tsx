@@ -6,7 +6,7 @@ import { ethers } from 'ethers';
 import Coingecko from '@coingecko/coingecko-typescript';
 
 // ── Contract addresses ────────────────────────────────────────
-const LIAISON_CONTRACT = '0x61481d83965a494773087628874a2f8d44c27cc2';
+const LIAISON_CONTRACT = '0x516bAE403576C04e182fB5d8255dc285b0361443';
 // USDT on Ethereum mainnet
 const USDT_CONTRACT    = '0xdAC17F958D2ee523a2206206994597C13D831ec7';
 
@@ -89,7 +89,7 @@ const fetchEthUsdPrice = async (): Promise<number> => {
 const fetchLiaisonPrice = async (): Promise<number> => {
   try {
     const res = await fetch(
-      'https://api.geckoterminal.com/api/v2/networks/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236',
+      'https://api.geckoterminal.com/api/v2/networks/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80',
       { headers: { Accept: 'application/json;version=20230302' } }
     );
     if (!res.ok) throw new Error(`GeckoTerminal API error: ${res.status}`);
@@ -212,8 +212,9 @@ const Portfolio = () => {
                   Open Swap <ArrowUpRight size={14} />
                 </button>
               </Link>
+              {/* Temporarily hidden — restore when staking is re-enabled
               <a 
-                href="https://app.unvest.io/projects/1/0x61481d83965a494773087628874a2f8d44c27cc2/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
+                href="https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
                 target="_blank"
                 rel="noreferrer"
                 style={{ textDecoration: 'none' }}
@@ -222,6 +223,7 @@ const Portfolio = () => {
                   Staking Pool <ArrowUpRight size={14} />
                 </button>
               </a>
+              */}
               <button
                 id="portfolio-refresh-btn"
                 onClick={handleRefresh}

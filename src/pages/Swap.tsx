@@ -1,15 +1,15 @@
 import { useState, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import { RefreshCw, ExternalLink, Wallet, BarChart3, ShieldCheck, Shield, Coins } from 'lucide-react';
+import { RefreshCw, ExternalLink, Wallet, BarChart3, ShieldCheck, Shield } from 'lucide-react';
 import { ethers } from 'ethers';
 import { useWeb3ModalProvider } from '@web3modal/ethers/react';
 import CustomSwapWidget from '../components/swap/CustomSwapWidget';
 import LiaisonChart from '../components/LiaisonChart';
 
-const GECKO_TERMINAL_URL = 'https://www.geckoterminal.com/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236';
+const GECKO_TERMINAL_URL = 'https://www.geckoterminal.com/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80';
 
 const LIAISON_TOKEN = {
-  address: '0x61481d83965a494773087628874a2f8d44c27cc2',
+  address: '0x516bAE403576C04e182fB5d8255dc285b0361443',
 };
 
 
@@ -23,7 +23,7 @@ const Swap = () => {
     setPriceLoading(true);
     try {
       const res = await fetch(
-        'https://api.geckoterminal.com/api/v2/networks/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236',
+        'https://api.geckoterminal.com/api/v2/networks/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80',
         { headers: { Accept: 'application/json;version=20230302' } }
       );
       if (!res.ok) throw new Error(`GeckoTerminal API error: ${res.status}`);
@@ -235,8 +235,9 @@ const Swap = () => {
                 <Wallet size={16} /> Add LIA to Institutional Wallet
               </button>
 
+              {/* Temporarily hidden — restore when staking is re-enabled
               <a 
-                href="https://app.unvest.io/projects/1/0x61481d83965a494773087628874a2f8d44c27cc2/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
+                href="https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
                 target="_blank"
                 rel="noreferrer"
                 style={{ 
@@ -263,6 +264,7 @@ const Swap = () => {
               >
                 <Coins size={16} /> Access Liaison Staking Pool
               </a>
+              */}
             </div>
           </motion.div>
 
@@ -308,7 +310,7 @@ const Swap = () => {
                   <span style={{ fontSize: '12px', fontWeight: 700, color: 'rgba(255,255,255,0.7)' }}>Binance Web3 Portal</span>
                 </div>
                 <a 
-                  href="https://web3.binance.com/en-IN/token/eth/0x61481d83965a494773087628874a2f8d44c27cc2"
+                  href="https://web3.binance.com/en-IN/token/eth/0x516bAE403576C04e182fB5d8255dc285b0361443"
                   target="_blank"
                   rel="noreferrer"
                   style={{ 

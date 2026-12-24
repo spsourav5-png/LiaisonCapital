@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { BookOpen, Code2, FileText, Layers, Network, Shield, Zap } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-const CONTRACT = '0x61481d83965a494773087628874a2f8d44c27cc2';
+const CONTRACT = '0x516bAE403576C04e182fB5d8255dc285b0361443';
 
 const SPECS = [
   { label: 'Token Name',     value: 'Liaison' },

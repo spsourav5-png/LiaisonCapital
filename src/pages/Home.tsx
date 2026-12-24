@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, BookOpen, ShieldCheck, X, CheckCircle2, ChevronRight, Lock, Globe, BarChart3, Shield, TrendingUp, Coins, ExternalLink } from 'lucide-react';
+import { ArrowRight, BookOpen, ShieldCheck, X, CheckCircle2, ChevronRight, Lock, Globe, BarChart3, TrendingUp } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 // ── Shared Modal Component ─────────────────────────────────────
@@ -83,7 +83,7 @@ const Home = () => {
     const fetchPrice = async () => {
       try {
         const res = await fetch(
-          'https://api.geckoterminal.com/api/v2/networks/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236',
+          'https://api.geckoterminal.com/api/v2/networks/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80',
           { headers: { Accept: 'application/json;version=20230302' } }
         );
         if (!res.ok) throw new Error(`GeckoTerminal API error: ${res.status}`);
@@ -323,9 +323,10 @@ const Home = () => {
             <p style={{ color: 'var(--text-secondary)', fontSize: '16px', lineHeight: 1.8, marginBottom: '32px', fontWeight: 500 }}>
               Maximize your LIA capital efficiency by participating in the official staking pools powered by Unvest. Earn secure yield rewards governed by decentralized smart contract technology.
             </p>
+            {/* Temporarily hidden — restore when staking is re-enabled
             <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
               <a 
-                href="https://app.unvest.io/projects/1/0x61481d83965a494773087628874a2f8d44c27cc2/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2" 
+                href="https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 style={{ textDecoration: 'none' }}
@@ -335,6 +336,7 @@ const Home = () => {
                 </button>
               </a>
             </div>
+            */}
           </motion.div>
 
           <motion.div
@@ -405,7 +407,7 @@ const Home = () => {
             width="100%" 
             id="geckoterminal-score-card" 
             title="GT Security Score Card" 
-            src="https://www.geckoterminal.com/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236/security?size=max&color=dark" 
+            src="https://www.geckoterminal.com/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80/security?size=max&color=dark" 
             style={{ border: 'none', borderRadius: '16px' }}
             allow="clipboard-write" 
             allowFullScreen
