@@ -81,10 +81,14 @@ const LiaisonChart = () => {
         if (!res.ok) throw new Error(`OHLCV fetch failed: ${res.status}`);
         const json = await res.json();
         // GeckoTerminal OHLCV: [ [timestamp, open, high, low, close, volume], ... ]
+        // The API returns candles newest-first; sort oldest → newest so the line
+        // runs left to right, the header shows the latest close, and % change
+        // compares the start of the selected period to the latest price.
         const raw: number[][] = json?.data?.attributes?.ohlcv_list ?? [];
         if (cancelled || !raw.length) return;
 
-        const points: ChartPoint[] = raw.map(([ts, , , , close]) => ({
+        const chronological = [...raw].sort((a, b) => a[0] - b[0]);
+        const points: ChartPoint[] = chronological.map(([ts, , , , close]) => ({
           time: labelFn(ts),
           price: close,
         }));
