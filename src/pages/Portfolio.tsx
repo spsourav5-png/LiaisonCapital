@@ -6,7 +6,7 @@ import { ethers } from 'ethers';
 import Coingecko from '@coingecko/coingecko-typescript';
 
 // ── Contract addresses ────────────────────────────────────────
-const LIAISON_CONTRACT = '0x61481d83965a494773087628874a2f8d44c27cc2';
+const LIAISON_CONTRACT = '0x516bAE403576C04e182fB5d8255dc285b0361443';
 // USDT on Ethereum mainnet
 const USDT_CONTRACT    = '0xdAC17F958D2ee523a2206206994597C13D831ec7';
 
@@ -212,8 +212,9 @@ const Portfolio = () => {
                   Open Swap <ArrowUpRight size={14} />
                 </button>
               </Link>
+              {/* Temporarily hidden — restore when staking is re-enabled
               <a 
-                href="https://app.unvest.io/projects/1/0x61481d83965a494773087628874a2f8d44c27cc2/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
+                href="https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2"
                 target="_blank"
                 rel="noreferrer"
                 style={{ textDecoration: 'none' }}
@@ -222,6 +223,7 @@ const Portfolio = () => {
                   Staking Pool <ArrowUpRight size={14} />
                 </button>
               </a>
+              */}
               <button
                 id="portfolio-refresh-btn"
                 onClick={handleRefresh}

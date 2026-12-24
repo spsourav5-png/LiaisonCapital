@@ -19,7 +19,7 @@ const MILESTONES = [
 ];
 
 const About = () => {
-  const CONTRACT = '0x61481d83965a494773087628874a2f8d44c27cc2';
+  const CONTRACT = '0x516bAE403576C04e182fB5d8255dc285b0361443';
 
   return (
     <div className="relative overflow-hidden">

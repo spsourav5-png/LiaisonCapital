@@ -7,15 +7,14 @@ import Home from './pages/Home';
 import Swap from './pages/Swap';
 import Portfolio from './pages/Portfolio';
 import Protocol from './pages/Protocol';
-import NFTPage from './pages/NFTPage';
 import { Web3ModalProvider } from './Web3ModalProvider';
 import { motion } from 'framer-motion';
 import { Toaster } from 'sonner';
 import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 
-const CONTRACT = '0x61481d83965a494773087628874a2f8d44c27cc2';
-const SHORT_CONTRACT = '0x61481d83...7cc2';
+const CONTRACT = '0x516bAE403576C04e182fB5d8255dc285b0361443';
+const SHORT_CONTRACT = '0x516bAE40...1443';
 
 // ── 404 Page ──────────────────────────────────────────────────
 const NotFound = () => (
@@ -134,7 +133,8 @@ const Footer = () => {
               { label: 'DexScreener', href: `https://dexscreener.com/ethereum/${CONTRACT}` },
               { label: 'GeckoTerminal', href: 'https://www.geckoterminal.com/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236' },
               { label: 'Uniswap Portal', href: 'https://app.uniswap.org' },
-              { label: 'Unvest Staking Pool', href: 'https://app.unvest.io/projects/1/0x61481d83965a494773087628874a2f8d44c27cc2/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2' },
+              // Temporarily hidden — restore when staking is re-enabled
+              // { label: 'Unvest Staking Pool', href: 'https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2' },
               { label: 'Community Telegram', href: 'https://t.me/axionnofficial' },
             ].map(l => (
               <div key={l.label} style={{ marginBottom: '14px' }}>
@@ -199,7 +199,6 @@ function App() {
               <Route path="/"          element={<Home />} />
               <Route path="/swap"      element={<Swap />} />
               <Route path="/portfolio" element={<Portfolio />} />
-              <Route path="/nfts"      element={<NFTPage />} />
               <Route path="/protocol"  element={<Protocol />} />
               <Route path="/roadmap"   element={<motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }}><Home /></motion.div>} />
               <Route path="*"          element={<NotFound />} />
