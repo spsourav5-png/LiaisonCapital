@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { label: 'Swap',      path: '/swap' },
   { label: 'Portfolio', path: '/portfolio' },
   { label: 'Protocol',  path: '/protocol' },
+  { label: 'Visit CRM', path: 'https://liaison-crm.vercel.app/', isExternal: true },
   // Temporarily hidden — restore when staking is re-enabled
   // { label: 'Staking',   path: 'https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2', isExternal: true },
 ];
