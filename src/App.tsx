@@ -131,7 +131,7 @@ const Footer = () => {
             {[
               { label: 'Etherscan', href: `https://etherscan.io/token/${CONTRACT}` },
               { label: 'DexScreener', href: `https://dexscreener.com/ethereum/${CONTRACT}` },
-              { label: 'GeckoTerminal', href: 'https://www.geckoterminal.com/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236' },
+              { label: 'GeckoTerminal', href: 'https://www.geckoterminal.com/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80' },
               { label: 'Uniswap Portal', href: 'https://app.uniswap.org' },
               // Temporarily hidden — restore when staking is re-enabled
               // { label: 'Unvest Staking Pool', href: 'https://app.unvest.io/projects/1/0x516bAE403576C04e182fB5d8255dc285b0361443/staking-pools/0xbb5cacceaefb51134a91ded8bee8473ee95626b2' },

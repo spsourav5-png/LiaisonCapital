@@ -83,7 +83,7 @@ const Home = () => {
     const fetchPrice = async () => {
       try {
         const res = await fetch(
-          'https://api.geckoterminal.com/api/v2/networks/eth/pools/0xe9e3ebbc23869de7624dd37eb7f23f43fb1704ff938328b6f8db24808f70c236',
+          'https://api.geckoterminal.com/api/v2/networks/eth/pools/0x07e365d7599f8c37581082abd2f111f7d322ad80',
           { headers: { Accept: 'application/json;version=20230302' } }
         );
         if (!res.ok) throw new Error(`GeckoTerminal API error: ${res.status}`);
